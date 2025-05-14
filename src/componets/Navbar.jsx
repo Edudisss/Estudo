@@ -1,33 +1,31 @@
 // src/components/Navbar.jsx
 import { Link } from "react-router-dom";
-import logo from "../assets/orangeball-logo.png"; // salve o logo aqui
+import Logo from "../LogoOrangeBall.png"; // Ajuste o caminho se necessário
 
-function Navbar() {
+
+export default function Navbar() {
   return (
-    <div className="relative bg-orange-400 text-black">
-      <div className="flex justify-between items-center px-8 py-4">
-        <div className="flex space-x-8 font-bold text-lg">
-          <Link to="/">INICIO</Link>
-          <Link to="/players">JOGADORES</Link>
-          <Link to="/teams">TIMES</Link>
+    <nav className="bg-white shadow-md fixed w-full top-0 z-50">
+      <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+        {/* LOGO */}
+        <div className="flex items-center">
+          <img src={Logo} alt="OrangeBall Logo" className="h-10 mr-3" />
+          <span className="text-2xl font-bold text-orange-500">ORANGEBALL</span>
         </div>
-        <div>
-          <img src={logo} alt="OrangeBall Logo" className="h-12" />
+
+        {/* LINKS */}
+        <div className="space-x-6">
+          <a href="#" className="text-gray-700 hover:text-orange-500 font-medium">
+            Home
+          </a>
+          <a href="#" className="text-gray-700 hover:text-orange-500 font-medium">
+            Estatísticas
+          </a>
+          <a href="#" className="text-gray-700 hover:text-orange-500 font-medium">
+            Jogadores
+          </a>
         </div>
       </div>
-      {/* WAVE */}
-      <svg
-        className="absolute bottom-0 left-0 w-full"
-        viewBox="0 0 1440 100"
-        preserveAspectRatio="none"
-      >
-        <path
-          d="M0,0 C360,100 1080,0 1440,100 L1440,0 L0,0 Z"
-          fill="#fbbf24"
-        />
-      </svg>
-    </div>
+    </nav>
   );
 }
-
-export default Navbar;
