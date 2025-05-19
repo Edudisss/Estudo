@@ -6,29 +6,16 @@ export default function Home() {
     <div className="font-sans text-gray-800">
       {/* HERO SECTION */}
       <section className="relative bg-orange-400 text-white overflow-hidden">
-        <div className="max-w-6xl mx-auto px-6 py-20 text-center">
-          <h1 className="text-5xl font-bold mb-4 animate-fade-in">
+        <div className="max-w-6x1 mx-auto px-10 py-4max-w-6xl mx-auto px-10 pt-28 pb-8 text-center0 pb-8 text-center">
+          <h1 className="text-5xl font-bold mb-5 animate-fade-in">
             Bem-vindo ao ORANGEBALL
           </h1>
-          <p className="text-xl">
+          <p className="text-xl mb-5">
             Estatísticas da NBA com estilo, simplicidade e impacto visual.
           </p>
         </div>
 
-        {/* ONDA INFERIOR */}
-        <div className="absolute bottom-0 left-0 w-full overflow-hidden leading-[0]">
-          <svg
-            className="relative block w-[calc(100%+1.3px)] h-20"
-            xmlns="http://www.w3.org/2000/svg"
-            viewBox="0 0 1200 120"
-            preserveAspectRatio="none"
-          >
-            <path
-              d="M0,0V46.29c47.39,22.24,98.91,29,148.91,15.87C284,28,358,0,435.64,0S622,28,714.56,28C802,28,869,0,936,0s127,28,192,28V0Z"
-              className="fill-white"
-            ></path>
-          </svg>
-        </div>
+        
       </section>
 
       {/* DESTAQUES */}
