@@ -10,6 +10,7 @@
     "webpack": "^5.99.8"
   },
   "dependencies": {
+    "@balldontlie/sdk": "^1.2.2",
     "react": "^18.0.0",
     "react-dom": "^18.0.0",
     "react-router-dom": "^7.6.0",

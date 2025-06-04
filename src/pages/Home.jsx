@@ -37,7 +37,7 @@ export default function Home() {
             </div>
             <div className="bg-orange-100 rounded-2xl shadow-md p-6 hover:scale-105 transition">
               <h3 className="text-xl font-bold mb-2">Giannis Antetokounmpo</h3>
-              <p>PTS: 31.2 • REB: 11.8 • AST: 5.6</p>
+              <p id="gianis">PTS: 31.2 • REB: 11.8 • AST: 5.6</p>
             </div>
           </div>
         </div>
