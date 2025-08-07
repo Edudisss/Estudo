@@ -6,7 +6,7 @@ export default function Home() {
     <div className="font-sans text-gray-800">
       {/* HERO SECTION */}
       <section className="relative bg-orange-400 text-white overflow-hidden">
-        <div className="max-w-6x1 mx-auto px-10 py-4max-w-6xl mx-auto px-10 pt-28 pb-8 text-center0 pb-8 text-center">
+        <div className="max-w-6x1 mx-auto px-10 py-4max-w-6xl pt-28  text-center0 pb-8 text-center">
           <h1 className="text-5xl font-bold mb-5 animate-fade-in">
             Bem-vindo ao ORANGEBALL
           </h1>
@@ -37,7 +37,7 @@ export default function Home() {
             </div>
             <div className="bg-orange-100 rounded-2xl shadow-md p-6 hover:scale-105 transition">
               <h3 className="text-xl font-bold mb-2">Giannis Antetokounmpo</h3>
-              <p id="gianis">PTS: 31.2 • REB: 11.8 • AST: 5.6</p>
+              <p>PTS: 31.2 • REB: 11.8 • AST: 5.6</p>
             </div>
           </div>
         </div>

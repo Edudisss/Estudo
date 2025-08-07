@@ -2,6 +2,7 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
+import PaginaDeLogin from './componets/PaginaDeLogin'
 import Home from "./pages/Home";
 import Players from "./pages/Players";
 import Teams from "./pages/Teams";
@@ -15,6 +16,7 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/players" element={<Players />} />
           <Route path="/teams" element={<Teams />} />
+          <Route path="/login" element={<PaginaDeLogin />} />
         </Routes>
       </div>
     </Router>

@@ -24,6 +24,18 @@ export default function Navbar() {
           <a href="#" className="text-gray-700 hover:text-orange-500 font-medium">
             Jogadores
           </a>
+          
+         <div className="border border-gray-400 p-4 rounded-md inline-block bg-gray-00 ">
+  <a  href="/login" className="text-gray-700 hover:text-orange-500 font-medium text-center">
+    Entrar/Logar
+  </a>
+</div>
+  <div className="border border-gray-400 p-4 rounded-md inline-block bg-orange-500">
+  <a href="#" className="text-gray-700 hover:text-white font-medium ">
+    Criar Conta
+  </a>
+</div>
+
         </div>
       </div>
     </nav>

@@ -14,6 +14,6 @@ async function getTeams() {
 
 // Using promises
 api.nba
-  .getPlayers()
+  .getPlayers({ search: "wembanyama" })
   .then((response) => console.log(response.data))
   .catch((error) => console.error(error));
