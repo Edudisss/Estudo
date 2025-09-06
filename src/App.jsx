@@ -10,7 +10,7 @@ function App() {
   return (
     <Router>
       <div className="font-sans">
-        <Navbar /> {/* Aqui ela aparece sempre */}
+        <Navbar /> {}
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/players" element={<Players />} />
