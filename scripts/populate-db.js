@@ -7,7 +7,7 @@ const { Pool } = require('pg');
 const axios = require('axios');
 const cron = require('node-cron');
 require('dotenv').config();
- 
+
 // ================================
 // CONFIGURAÇÕES
 // ================================
