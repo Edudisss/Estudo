@@ -11,7 +11,7 @@ export default function Home() {
             Bem-vindo ao ORANGEBALL
           </h1>
           <p className="text-xl mb-5">
-            Estatísticas da NBA com estilo, simplicidade e impacto visual.
+            Estatísticas da NBA com estilo, dei a bunda pro lamelo dick e nao pro lamelo ball.
           </p>
         </div>
 
