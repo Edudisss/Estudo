@@ -1,31 +1,37 @@
 import { Link } from "react-router-dom";
-import Logo from "../LogoOrangeBall.png"; // Ajuste o caminho se necessári
-
-import { useState } from 'react';
+import { useState } from "react";
+import Logo from "../LOGORPGLIFE.png";
 
 function PaginaDeLogin() {
-  const [email, setEmail] = useState('');
-  const [senha, setSenha] = useState('');
+  const [email, setEmail] = useState("");
+  const [senha, setSenha] = useState("");
 
   const handleLogin = (e) => {
     e.preventDefault();
-    // Aqui você pode conectar com backend ou Firebase futuramente
-    console.log('Email:', email);
-    console.log('Senha:', senha);
-    alert('Login simulado com sucesso!');
+    console.log("Email:", email);
+    console.log("Senha:", senha);
+    alert("Login simulado com sucesso!");
   };
 
   return (
-    <div className="min-h-screen flex items-center justify-center bg-gray-100">
-      <div className="bg-white p-8 rounded-2xl shadow-md w-full max-w-md">
-        <h2 className="text-2xl font-bold mb-6 text-center text-gray-800">Login</h2>
+    <div className="min-h-screen flex items-center justify-center bg-black text-gray-200">
+      <div className="bg-zinc-900 p-8 rounded-2xl border border-green-500/30 shadow-[0_0_40px_rgba(34,197,94,0.15)] w-full max-w-md">
+        
+        <div className="flex flex-col items-center mb-6">
+          <img src={Logo} alt="Life RPG" className="w-20 mb-3" />
+          <h2 className="text-2xl font-bold text-green-400">
+            Entrar no Life RPG
+          </h2>
+        </div>
+
         <form onSubmit={handleLogin}>
           <div className="mb-4">
-            <label htmlFor="email" className="block text-gray-700 mb-1">Email</label>
+            <label className="block text-sm mb-1 text-gray-400">
+              Email
+            </label>
             <input
               type="email"
-              id="email"
-              className="w-full px-4 py-2 border rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500"
+              className="w-full px-4 py-2 rounded-xl bg-black border border-green-500/30 focus:outline-none focus:ring-2 focus:ring-green-500 text-gray-200"
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               required
@@ -33,11 +39,12 @@ function PaginaDeLogin() {
           </div>
 
           <div className="mb-6">
-            <label htmlFor="senha" className="block text-gray-700 mb-1">Senha</label>
+            <label className="block text-sm mb-1 text-gray-400">
+              Senha
+            </label>
             <input
               type="password"
-              id="senha"
-              className="w-full px-4 py-2 border rounded-xl focus:outline-none focus:ring-2 focus:ring-orange-500"
+              className="w-full px-4 py-2 rounded-xl bg-black border border-green-500/30 focus:outline-none focus:ring-2 focus:ring-green-500 text-gray-200"
               value={senha}
               onChange={(e) => setSenha(e.target.value)}
               required
@@ -46,11 +53,18 @@ function PaginaDeLogin() {
 
           <button
             type="submit"
-            className="w-full bg-orange-500 hover:bg-orange-600 text-white font-semibold py-2 rounded-xl transition-colors"
+            className="w-full bg-green-500 hover:bg-green-400 text-black font-semibold py-2 rounded-xl transition"
           >
             Entrar
           </button>
         </form>
+
+        <p className="text-center text-sm text-gray-400 mt-6">
+          Não tem conta?{" "}
+          <Link to="/register" className="text-green-400 hover:underline">
+            Criar conta
+          </Link>
+        </p>
       </div>
     </div>
   );
