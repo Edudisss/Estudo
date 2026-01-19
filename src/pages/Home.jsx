@@ -3,45 +3,104 @@ import React from "react";
 
 export default function Home() {
   return (
-    <div className="font-sans text-gray-800">
-      {/* HERO SECTION */}
-      <section className="relative bg-orange-400 text-white overflow-hidden">
-        <div className="max-w-6x1 mx-auto px-10 py-4max-w-6xl pt-28 text-center0 pb-8 text-center">
-          <h1 className="text-5xl font-bold mb-5 animate-fade-in">
-            Bem-vindo ao ORANGEBALL
+    <div className="font-sans bg-black text-gray-200 min-h-screen">
+      {/* HERO */}
+      <section className="relative bg-gradient-to-b from-black via-zinc-900 to-black text-white overflow-hidden">
+        <div className="max-w-6xl mx-auto px-10 pt-32 pb-20 text-center">
+          <h1 className="text-6xl font-extrabold mb-6 text-green-400 tracking-wide">
+            LIFE RPG
           </h1>
-          <p className="text-xl mb-5">
-            Estatísticas da NBA com estilo, simplicidade e impacto visual.
-          </p>
-        </div>
 
-        
+          <p className="text-2xl text-gray-400 max-w-3xl mx-auto mb-10">
+            Transforme sua vida real em um RPG.
+            Evolua hábitos, complete missões, ganhe XP e suba de nível todos os dias.
+          </p>
+
+          <div className="flex justify-center gap-4">
+            <button className="bg-green-500 text-black font-semibold px-8 py-3 rounded-xl hover:bg-green-400 transition">
+              Começar agora
+            </button>
+            <button className="border border-green-500 text-green-400 px-8 py-3 rounded-xl hover:bg-green-500/10 transition">
+              Ver como funciona
+            </button>
+          </div>
+        </div>
       </section>
 
-      {/* DESTAQUES */}
-      <section className="bg-white py-16">
+      {/* COMO FUNCIONA */}
+      <section className="bg-black py-20">
         <div className="max-w-6xl mx-auto px-6">
-          <h2 className="text-3xl font-semibold text-center mb-10">
-            Jogadores em destaque
+          <h2 className="text-4xl font-bold text-center mb-14 text-green-400">
+            Como funciona
           </h2>
 
-          {/*Cards*/}
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
-            <div className="bg-orange-100 rounded-2xl shadow-md p-6 hover:scale-105 transition">
-              <h3 className="text-xl font-bold mb-2">LeBron James</h3>
-              <p>PTS: 28.3 • REB: 8.9 • AST: 7.5</p>
-            </div>
-            <div className="bg-orange-100 rounded-2xl shadow-md p-6 hover:scale-105 transition">
-              <h3 className="text-xl font-bold mb-2">Stephen Curry</h3>
-              <p>PTS: 30.1 • REB: 5.4 • AST: 6.2</p>
-            </div>
-            <div className="bg-orange-100 rounded-2xl shadow-md p-6 hover:scale-105 transition">
-              <h3 className="text-xl font-bold mb-2">Giannis Antetokounmpo</h3>
-              <p id="gianis">PTS: 31.2 • REB: 11.8 • AST: 5.6</p>
-            </div>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <FeatureCard
+              title="Crie hábitos"
+              text="Defina hábitos diários como treino, estudo, leitura ou foco. Você escolhe as missões."
+              icon="📌"
+            />
+            <FeatureCard
+              title="Ganhe XP e moedas"
+              text="Complete hábitos, mantenha streaks e ganhe recompensas dentro do sistema."
+              icon="⚡"
+            />
+            <FeatureCard
+              title="Suba de nível"
+              text="Evolua seu personagem, acompanhe estatísticas e veja sua progressão ao longo do tempo."
+              icon="🏆"
+            />
           </div>
+        </div>
+      </section>
+
+      {/* DIFERENCIAL */}
+      <section className="bg-zinc-900 py-20 border-t border-green-500/10">
+        <div className="max-w-5xl mx-auto px-6 text-center">
+          <h2 className="text-4xl font-bold mb-6 text-green-400">
+            Sua vida, como um jogo
+          </h2>
+
+          <p className="text-xl text-gray-400 max-w-3xl mx-auto">
+            Nada de motivação vazia.
+            Aqui, disciplina vira XP, constância vira streak
+            e evolução é visível, mensurável e viciante.
+          </p>
+        </div>
+      </section>
+
+      {/* CALL TO ACTION */}
+      <section className="bg-black py-24">
+        <div className="max-w-5xl mx-auto px-6 text-center">
+          <h2 className="text-4xl font-bold mb-6 text-green-400">
+            Pronto para evoluir?
+          </h2>
+
+          <p className="text-lg text-gray-400 mb-10">
+            Comece hoje e transforme sua rotina em progresso real.
+          </p>
+
+          <button className="bg-green-500 text-black font-semibold px-10 py-4 rounded-2xl hover:bg-green-400 transition">
+            Criar minha conta
+          </button>
         </div>
       </section>
     </div>
   );
 }
+
+/* COMPONENTE AUXILIAR */
+function FeatureCard({ title, text, icon }) {
+  return (
+    <div className="bg-zinc-900 border border-green-500/30 rounded-2xl p-8 text-center hover:scale-105 hover:shadow-[0_0_30px_rgba(34,197,94,0.25)] transition">
+      <div className="text-4xl mb-4">{icon}</div>
+      <h3 className="text-2xl font-bold mb-3 text-green-400">
+        {title}
+      </h3>
+      <p className="text-gray-400">
+        {text}
+      </p>
+    </div>
+  );
+}
+

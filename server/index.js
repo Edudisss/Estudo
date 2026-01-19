@@ -15,6 +15,7 @@ const pool = new Pool({
     port: process.env.DB_PORT,
 });
 
+HEAD
 // Middlewares
 app.use(cors());
 app.use(express.json());
@@ -35,3 +36,8 @@ app.listen(PORT, () => {
     console.log(`🏀 Servidor NBA rodando na porta ${PORT}`);
     console.log(`🌐 Acesse: http://localhost:${PORT}`);
 });
+// Using promises
+api.nba
+  .getPlayers({ search: "wembanyama" })
+  .then((response) => console.log(response.data))
+  .catch((error) => console.error(error));ac7b85ee30edefe0b295fbd739ae01a49c5bea84
