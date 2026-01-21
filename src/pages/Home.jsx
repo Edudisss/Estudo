@@ -8,7 +8,7 @@ export default function Home() {
       <section className="relative bg-gradient-to-b from-black via-zinc-900 to-black text-white overflow-hidden">
         <div className="max-w-6xl mx-auto px-10 pt-32 pb-20 text-center">
           <h1 className="text-6xl font-extrabold mb-6 text-green-400 tracking-wide">
-            LIFE RPG
+            LIFE RPG penis
           </h1>
 
           <p className="text-2xl text-gray-400 max-w-3xl mx-auto mb-10">
